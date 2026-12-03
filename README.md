@@ -1,3 +1,21 @@
+# Drei Assistenten fürs Geschichtsstudium
+
+Gian Peter Ochsner hat drei eigenständige Assistenten für Geschichtsstudierende entwickelt. Du kannst sie in ChatGPT oder Codex verwenden. Sie antworten auf Schweizer Hochdeutsch. Hier findest du die Dokumentation und Hilfe zu den drei Plugins. Die Feedbackassistentin ist derzeit privat verfügbar. Ihre Einreichung im Plugin-Verzeichnis ist zurückgestellt.
+
+| Assistent | Ein fiktives Beispiel aus dem Studium |
+| --- | --- |
+| **Feedbackassistentin fürs Geschichtsstudium** | Auf deinem Arbeitsblatt fragst du, welche Beschäftigten sich eine Tramfahrt leisten konnten. Du hast den Fahrpreis eingetragen und willst eine Lohnliste heranziehen. Die Assistentin macht dich auf die fehlende Datierung aufmerksam. Du entscheidest, welche Liste zeitlich zum Fahrpreis passt, und überarbeitest deinen Eintrag. |
+| **Sokratischer Tutor Quellenarbeit** | Du datierst eine Brückeneröffnung anhand einer Gedenktafel. Der Tutor fragt: «Welches Ereignis datiert die Inschrift?» Du liest die Stelle nochmals und entscheidest, was die Tafel belegt. |
+| **Coach geschichtswissenschaftliche Debatten** | Für deine Eröffnung in einer mündlichen Debatte zitierst du die Rezension eines Buchs über öffentliche Parks. Der Coach fragt: «Wessen Urteil gibst du hier wieder?» Du prüfst die Stelle und entscheidest, wem du die Aussage in deinem Beitrag zuschreibst. |
+
+Jedes Plugin enthält die Anleitung für seine Rolle, eine Übung und ein Symbol. Die Feedbackassistentin kann dir zu einem eigenen Entwurf, einer Gliederung oder einem Arbeitsplan Rückmeldung geben. Mit dem Tutor untersuchst du die Herkunft, Bedeutung oder Aussagekraft einer Quelle. Beim Debattencoach prüfst du ein eigenes Argument oder einen Einwand an einer historischen Quelle oder einem Forschungstext.
+
+Der Feedbackassistentin liegen auch die Beurteilungskriterien für schriftliche Arbeiten und der *Kompass Geschichtsstudium* des Historischen Seminars der Universität Zürich vor. Für deine Arbeit sind dein Auftrag und die Kriterien der Lehrperson massgebend. [Beurteilungskriterien](https://www.hist.uzh.ch/de/studium/geschichte-studieren-in-zuerich/studienrelevante-dokumente/richtlinien-formulare.html) · [Kompass Geschichtsstudium](https://www.hist.uzh.ch/de/studium/geschichte-studieren-in-zuerich/studienrelevante-dokumente/kompass-geschichtsstudium.html)
+
+[Hilfe und Rückmeldungen](SUPPORT.md) · [Datenschutz](PRIVACY.md) · [Nutzungsbedingungen](TERMS.md)
+
+---
+
 # History study assistants
 
 Gian Peter Ochsner developed three independent, German-language plugins for history students using ChatGPT or Codex. Each works in Swiss Standard German.

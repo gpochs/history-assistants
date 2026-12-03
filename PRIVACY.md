@@ -1,3 +1,17 @@
+# Datenschutz bei den drei Geschichtsassistenten
+
+Diese Hinweise gelten für die Feedbackassistentin, den Quellentutor und den Debattencoach von Gian Peter Ochsner.
+
+**Wenn du einen Assistenten verwendest.** Die Plugins bestehen aus Anleitungen und Arbeitsmaterial für ChatGPT oder Codex. Die von dir verwendete Plattform verarbeitet die Nachrichten, Quellenauszüge und Dateien, die du ihr zur Verfügung stellst. Der Herausgeber betreibt für die Plugins weder einen eigenen Server noch eine Nutzungsanalyse oder ein Kontosystem. Die Plugins übermitteln ihm deine Gespräche und Arbeiten auch nicht gesondert.
+
+**Quellen und Webrecherche.** Du kannst die Arbeit auf deine Unterlagen beschränken. Beim Debattencoach entscheidest du ausdrücklich, ob er ergänzend recherchieren darf. Wenn du eine Webrecherche erlaubst und die Plattform diese Funktion anbietet, können die Suchdienste der Plattform und deren Anbieter deine Suchanfragen verarbeiten. Dafür gelten die jeweiligen Datenschutzbestimmungen. Für eine Übung genügt oft ein erfundenes Beispiel, eine veröffentlichte Quelle oder ein kurzer anonymisierter Auszug.
+
+**Speichern und Löschen.** Chatverläufe, hochgeladene Dateien und Kopien in deinem Arbeitsbereich werden von der Plattform und den Speicherdiensten verwaltet, die du verwendest. Die Einstellungen für Aufbewahrung, Löschung und Freigabe findest du in deinem Konto oder Arbeitsbereich. Der Herausgeber führt keine eigene Plugin-Datenbank, aus der er deine Unterlagen abrufen oder löschen könnte.
+
+**Wenn du eine Rückmeldung gibst.** Bei einer Meldung auf GitHub sind dein dortiger Benutzername und dein Beitrag für das Projektteam und andere Lesende öffentlich sichtbar. Verwende erfundene Beispiele und lass persönliche oder vertrauliche Angaben weg. Deinen Beitrag kannst du auf GitHub bearbeiten. [Hilfe und Rückmeldungen](SUPPORT.md) · [Datenschutzerklärung von GitHub](https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement)
+
+---
+
 # Privacy notice for the history study assistants
 
 This notice covers **Feedbackassistentin Geschichte**, **Sokratischer Quellentutor** and **Coach für Geschichtsdebatten**, developed by Gian Peter Ochsner.
